@@ -1,0 +1,11 @@
+{
+"rules": [
+{
+"primary-output": "CMakeFiles/Pwd_Cracker_CLI.dir/File.cpp.o",
+"requires": [
+]
+}
+],
+"version": 0,
+"revision": 0
+}

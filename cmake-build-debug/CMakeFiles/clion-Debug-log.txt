@@ -1,0 +1,4 @@
+/home/agstmgp/.local/share/JetBrains/Toolbox/apps/clion/bin/cmake/linux/x64/bin/cmake -DCMAKE_BUILD_TYPE=Debug -DCMAKE_MAKE_PROGRAM=/home/agstmgp/.local/share/JetBrains/Toolbox/apps/clion/bin/ninja/linux/x64/ninja -G Ninja -S /home/agstmgp/CLionProjects/Pwd-Cracker-CLI-by-agst -B /home/agstmgp/CLionProjects/Pwd-Cracker-CLI-by-agst/cmake-build-debug
+-- Configuring done (0.0s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/agstmgp/CLionProjects/Pwd-Cracker-CLI-by-agst/cmake-build-debug

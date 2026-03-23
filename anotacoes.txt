@@ -1,0 +1,10 @@
+-wt -> word table
+-t -> target
+-b -> brute force
+    n -> numbers
+    c -> chars
+    s -> simbols
+
+-min -> min length
+-max -> max length
+

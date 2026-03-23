@@ -1,0 +1,32 @@
+[
+{
+  "directory": "/home/agstmgp/CLionProjects/Pwd-Cracker-CLI-by-agst/cmake-build-debug",
+  "command": "/usr/bin/c++ -g -std=gnu++20 -fdiagnostics-color=always -fmodules-ts -fmodule-mapper=CMakeFiles/Pwd_Cracker_CLI.dir/main.cpp.o.modmap -MD -fdeps-format=p1689r5 -x c++ -o CMakeFiles/Pwd_Cracker_CLI.dir/main.cpp.o -c /home/agstmgp/CLionProjects/Pwd-Cracker-CLI-by-agst/main.cpp",
+  "file": "/home/agstmgp/CLionProjects/Pwd-Cracker-CLI-by-agst/main.cpp",
+  "output": "/home/agstmgp/CLionProjects/Pwd-Cracker-CLI-by-agst/cmake-build-debug/CMakeFiles/Pwd_Cracker_CLI.dir/main.cpp.o"
+},
+{
+  "directory": "/home/agstmgp/CLionProjects/Pwd-Cracker-CLI-by-agst/cmake-build-debug",
+  "command": "/usr/bin/c++ -g -std=gnu++20 -fdiagnostics-color=always -fmodules-ts -fmodule-mapper=CMakeFiles/Pwd_Cracker_CLI.dir/sha256.cpp.o.modmap -MD -fdeps-format=p1689r5 -x c++ -o CMakeFiles/Pwd_Cracker_CLI.dir/sha256.cpp.o -c /home/agstmgp/CLionProjects/Pwd-Cracker-CLI-by-agst/sha256.cpp",
+  "file": "/home/agstmgp/CLionProjects/Pwd-Cracker-CLI-by-agst/sha256.cpp",
+  "output": "/home/agstmgp/CLionProjects/Pwd-Cracker-CLI-by-agst/cmake-build-debug/CMakeFiles/Pwd_Cracker_CLI.dir/sha256.cpp.o"
+},
+{
+  "directory": "/home/agstmgp/CLionProjects/Pwd-Cracker-CLI-by-agst/cmake-build-debug",
+  "command": "/usr/bin/c++ -g -std=gnu++20 -fdiagnostics-color=always -fmodules-ts -fmodule-mapper=CMakeFiles/Pwd_Cracker_CLI.dir/File.cpp.o.modmap -MD -fdeps-format=p1689r5 -x c++ -o CMakeFiles/Pwd_Cracker_CLI.dir/File.cpp.o -c /home/agstmgp/CLionProjects/Pwd-Cracker-CLI-by-agst/File.cpp",
+  "file": "/home/agstmgp/CLionProjects/Pwd-Cracker-CLI-by-agst/File.cpp",
+  "output": "/home/agstmgp/CLionProjects/Pwd-Cracker-CLI-by-agst/cmake-build-debug/CMakeFiles/Pwd_Cracker_CLI.dir/File.cpp.o"
+},
+{
+  "directory": "/home/agstmgp/CLionProjects/Pwd-Cracker-CLI-by-agst/cmake-build-debug",
+  "command": "/usr/bin/c++ -g -std=gnu++20 -fdiagnostics-color=always -fmodules-ts -fmodule-mapper=CMakeFiles/Pwd_Cracker_CLI.dir/CLI.cpp.o.modmap -MD -fdeps-format=p1689r5 -x c++ -o CMakeFiles/Pwd_Cracker_CLI.dir/CLI.cpp.o -c /home/agstmgp/CLionProjects/Pwd-Cracker-CLI-by-agst/CLI.cpp",
+  "file": "/home/agstmgp/CLionProjects/Pwd-Cracker-CLI-by-agst/CLI.cpp",
+  "output": "/home/agstmgp/CLionProjects/Pwd-Cracker-CLI-by-agst/cmake-build-debug/CMakeFiles/Pwd_Cracker_CLI.dir/CLI.cpp.o"
+},
+{
+  "directory": "/home/agstmgp/CLionProjects/Pwd-Cracker-CLI-by-agst/cmake-build-debug",
+  "command": "/usr/bin/c++ -g -std=gnu++20 -fdiagnostics-color=always -fmodules-ts -fmodule-mapper=CMakeFiles/Pwd_Cracker_CLI.dir/BruteForce.cpp.o.modmap -MD -fdeps-format=p1689r5 -x c++ -o CMakeFiles/Pwd_Cracker_CLI.dir/BruteForce.cpp.o -c /home/agstmgp/CLionProjects/Pwd-Cracker-CLI-by-agst/BruteForce.cpp",
+  "file": "/home/agstmgp/CLionProjects/Pwd-Cracker-CLI-by-agst/BruteForce.cpp",
+  "output": "/home/agstmgp/CLionProjects/Pwd-Cracker-CLI-by-agst/cmake-build-debug/CMakeFiles/Pwd_Cracker_CLI.dir/BruteForce.cpp.o"
+}
+]
